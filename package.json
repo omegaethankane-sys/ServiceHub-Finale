@@ -1,0 +1,14 @@
+{
+  "name": "servicehub",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "frontend:install": "npm --prefix frontend ci",
+    "frontend:build": "npm --prefix frontend run build",
+    "frontend:start": "npm --prefix frontend run start",
+    "backend:start": "npm --prefix backend start"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}
